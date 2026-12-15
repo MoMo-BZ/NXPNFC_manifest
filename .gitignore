@@ -8,3 +8,10 @@ dist/
 NXPNFCMW*/
 *.zip
 .venv/
+.ruff_cache/
+.nxpnfc-*.json
+.env
+.env.*
+.idea/
+.vscode/
+*.pyc

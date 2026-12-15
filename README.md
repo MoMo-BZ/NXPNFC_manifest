@@ -11,6 +11,18 @@ This community tool does not include AOSP, private components or customer hotfix
 | 13.09.00 | 16 | default.xml (unchanged) |
 | 17.07.00 | 13 | manifests/17.07.00.xml |
 
+## Quick start
+
+Run `python3 -m nxpnfc gui`, keep Android 17 selected and Follow branches unchecked,
+choose a separate folder and click Download. The GUI defaults to depth 1.
+Advanced offers ref overrides or branch sync, shallow cloning, verification, folder access, commit IDs and logs. Use the CLI for job counts, status, XML, locks and diff.
+Retry Failed retries selected failures. Download fills gaps and skips verified repositories.
+
+Refresh bypasses the six-hour cache in `~/.nxpnfc-refs.json`. Startup checks
+docs, Reference, firmware and DTA in the background. Candidate tags are advisory.
+Publication dates come from GitHub Releases when available. Follow branches tracks
+moving refs including firmware master. Use a separate folder for this mode.
+
 ## Android Repo
 
 ```sh
@@ -51,4 +63,27 @@ python3 -m nxpnfc sync --release 17.07.00 --latest --target-dir ./tracking
 Only Android 17 has tracking branches. Sync only fast-forwards clean tracking
 checkouts. Pinned sync verifies without switching commits. Re-run download
 to fill missing repositories. Failures return nonzero and successful projects
-are retained. Git downloads full history. No dependency on GitHub API tokens.
+are retained. The CLI defaults to full history. No dependency on GitHub API tokens.
+
+## V2.x development build
+
+Experimental profiles 14.0F.00, 15.0C.00 and 16.09.00 include DTA snapshots.
+Use Python 3.9+ and a recent Git. Run from the checkout or install locally with pipx.
+
+```sh
+nxpnfc lock --release 17.07.00 > a17.lock.json
+nxpnfc download --input a17.lock.json --jobs 4 --depth 1 --target-dir ./pinned
+nxpnfc verify --input a17.lock.json --target-dir ./pinned --json
+nxpnfc export --input a17.lock.json > pinned.xml
+nxpnfc lock --input pinned.xml > restored.lock.json
+nxpnfc diff 16.09.00 17.07.00 > changes.md
+nxpnfc discover --github-releases > candidates.json
+```
+
+Use --ref for common projects and repeat --set NAME=REF for overrides including firmware and DTA.
+Use full branch/tag refs or 40-character commit IDs. --latest tracks branches.
+Export defaults to SHA, or select --format tag or --format branch for homogeneous selections.
+Only flat XML with known GitHub projects and matching directory names is supported.
+Imported symbolic revisions resolve at runtime. Save the lock for repeatable downloads.
+--timeout applies per network command in seconds. --retries restarts a failed transfer.
+Ctrl+C cancels pending work. Completed checkouts are retained. Discovery is advisory only.
