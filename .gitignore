@@ -1,2 +1,10 @@
 
 .DS_Store
+
+__pycache__/
+*.egg-info/
+build/
+dist/
+NXPNFCMW*/
+*.zip
+.venv/
