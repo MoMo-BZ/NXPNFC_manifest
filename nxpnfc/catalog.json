@@ -1,0 +1,185 @@
+{
+  "12.0D.00": {
+    "NXPNFC_Reference": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "f49d854ecbe89f17fdf47d9afaa398a0ca1b8537"
+    },
+    "NXPNFC_I2CDriver": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "5e8c04a48dda6dfa4ec7230526db5d5f410464ac"
+    },
+    "NXPESE_SPIDriver": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "ffe2fee8c825d5d881c326167b46196af7a7d0c3"
+    },
+    "NFC_NCIHAL_Nfc": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "06631b45f2b13afd56524e46f9f9b3e38f6a5da3"
+    },
+    "NFC_NCIHAL_libnfc-nci": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "00e1148c885d3e6050ae83151a25ae9f2ee9cdf3"
+    },
+    "nfcandroid_nfc_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "37f9093ab47bba27cfe1e1ac3a6bf5f505dbed20"
+    },
+    "NFC_NCIHAL_base": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "60188a5219ae8dd7c9458e4ea65a05f077a38474"
+    },
+    "nfcandroid_frameworks": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "a2354a574331622c9c6ad3dbe4554a9c17ccfdb0"
+    },
+    "nfcandroid_se_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "73f43aee6b15e22bda9e61dbc8535aac32799428"
+    },
+    "nfcandroid_secureelement": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "6ef8cdb24f397631df277aaafd5b7ee993fa1143"
+    },
+    "nfcandroid_nxp_ese_clients": {
+      "ref": "refs/tags/NFC_AR_00_E800_12.0D.00_OpnSrc",
+      "sha": "c7f440be5cdbcdf4c2633c86999c42da1aaff98d"
+    },
+    "NXPAndroidDTA": {
+      "ref": "refs/tags/NFC_DTA_v13.00_OpnSrc",
+      "sha": "54b0180682f8a5925a7ff26b8ea4121c1eb4f83a"
+    }
+  },
+  "13.09.00": {
+    "NXPNFC_Reference": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "b15841196903a64a1b4792b1860c192ecfc71137"
+    },
+    "NXPNFC_I2CDriver": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "7dd0b7d5465df472af3bffe588e0c240861ad6b1"
+    },
+    "NXPESE_SPIDriver": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "a14b3bac46395b2b4c45cdfe9e7d2b1268f27958"
+    },
+    "NFC_NCIHAL_Nfc": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "dcac5f714b9ee54f9121c86f2791f9f3ad0dfdfc"
+    },
+    "NFC_NCIHAL_libnfc-nci": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "9f6c39d4d89c2227b1cab1fe908e34b6697c9166"
+    },
+    "nfcandroid_nfc_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "fdf4298af1780f48f79ec7fe1e3ba6e1fb8b8724"
+    },
+    "NFC_NCIHAL_base": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "714855faa5275de39c543b0947b3928bf8d0c55e"
+    },
+    "nfcandroid_frameworks": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "4bdce133dd057626b6d112aeea5edaff6fec74ed"
+    },
+    "nfcandroid_se_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "e2173e14dd47b5182e25bbf58945383f5e698170"
+    },
+    "nfcandroid_secureelement": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "ad4fcb47d918141e250f0197e51bfbd2dd7ce3a4"
+    },
+    "nfcandroid_nxp_ese_clients": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "b98e0e8cf2eef7674ce7cb2bf95f9397dcfa6f7d"
+    },
+    "NFC_NCIHAL_docs": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "cc1c30b2f081548858f750b1799281339d75256d"
+    },
+    "nfcandroid_weaver_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "63280d1dd6ae5c19e6aadc8151c3b34e7901921c"
+    },
+    "nfcandroid_keymint_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "da62eaeaed0e029c6f59243819436386670db7bd"
+    },
+    "nfcandroid_keymaster_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_1E800_13.09.00_OpnSrc",
+      "sha": "56d82ad3f2831bc740f4ceeec9edc4ff31ea05ad"
+    },
+    "NXPAndroidDTA": {
+      "ref": "refs/tags/NFC_DTA_v13.00_OpnSrc",
+      "sha": "54b0180682f8a5925a7ff26b8ea4121c1eb4f83a"
+    }
+  },
+  "17.07.00": {
+    "NFC_NCIHAL_docs": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "3ad2723e4284ec611211f893bb8a5289e0a16ab4",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "NXPAndroidDTA": {
+      "ref": "refs/heads/br_ar_new_dta_arch",
+      "sha": "6eb33a2e9ec892c01ae18a5de812ad17c5696505",
+      "latest": "refs/heads/br_ar_new_dta_arch"
+    },
+    "NXPESE_SPIDriver": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "189c5e4c55b6fe5238138352fb5d0883f73c588c",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "NXPNFC_I2CDriver": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "490936ea559af8ff15d84c11dd11b7ce81e543ae",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "NXPNFC_Reference": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "fec265fd947752853e994bb6ec35442abbd118f5",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "nfc-NXPNFCC_FW": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "0017c1fa4fb2d52f89ca393563068deb1b772b12",
+      "latest": "refs/heads/master"
+    },
+    "nfcandroid_frameworks_non_updatable": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "14344d1fae1a6825bc212517a816dba60525ee55",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "nfcandroid_keymint_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "6d472bb2eecb9185dd11ab6221fc42d315fc804f",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "nfcandroid_modules_nfc": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "a9b9a886dea2593d7cfa3d0b87440437eb37cc1d",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "nfcandroid_nfc_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "debec247cea5570d259db3138124201e3769a728",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "nfcandroid_se_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "582d149bebb97e01ec071bbcfa9a05e356958f50",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "nfcandroid_secureelement": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "adc2803d4a3c66e59656533a2001a78014532fdc",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    },
+    "nfcandroid_weaver_hidlimpl": {
+      "ref": "refs/tags/NFC_AR_00_7E800_17.07.00_OpnSrc",
+      "sha": "d16ca163db23c291355a4c8a50a828bb256aaa9b",
+      "latest": "refs/heads/br_ar_17_aosp_mainline"
+    }
+  }
+}

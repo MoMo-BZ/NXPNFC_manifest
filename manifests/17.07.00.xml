@@ -1,0 +1,17 @@
+<manifest>
+  <remote name="NXP" fetch="https://github.com/NXP/" />
+  <remote name="NXPNFCProject" fetch="https://github.com/NXPNFCProject/" />
+  <project name="NFC_NCIHAL_docs" path="NFC_NCIHAL_docs" remote="NXPNFCProject" revision="3ad2723e4284ec611211f893bb8a5289e0a16ab4" />
+  <project name="NXPAndroidDTA" path="NXPAndroidDTA" remote="NXPNFCProject" revision="6eb33a2e9ec892c01ae18a5de812ad17c5696505" />
+  <project name="NXPESE_SPIDriver" path="NXPESE_SPIDriver" remote="NXPNFCProject" revision="189c5e4c55b6fe5238138352fb5d0883f73c588c" />
+  <project name="NXPNFC_I2CDriver" path="NXPNFC_I2CDriver" remote="NXPNFCProject" revision="490936ea559af8ff15d84c11dd11b7ce81e543ae" />
+  <project name="NXPNFC_Reference" path="NXPNFC_Reference" remote="NXPNFCProject" revision="fec265fd947752853e994bb6ec35442abbd118f5" />
+  <project name="nfc-NXPNFCC_FW" path="nfc-NXPNFCC_FW" remote="NXP" revision="0017c1fa4fb2d52f89ca393563068deb1b772b12" />
+  <project name="nfcandroid_frameworks_non_updatable" path="nfcandroid_frameworks_non_updatable" remote="NXPNFCProject" revision="14344d1fae1a6825bc212517a816dba60525ee55" />
+  <project name="nfcandroid_keymint_hidlimpl" path="nfcandroid_keymint_hidlimpl" remote="NXPNFCProject" revision="6d472bb2eecb9185dd11ab6221fc42d315fc804f" />
+  <project name="nfcandroid_modules_nfc" path="nfcandroid_modules_nfc" remote="NXPNFCProject" revision="a9b9a886dea2593d7cfa3d0b87440437eb37cc1d" />
+  <project name="nfcandroid_nfc_hidlimpl" path="nfcandroid_nfc_hidlimpl" remote="NXPNFCProject" revision="debec247cea5570d259db3138124201e3769a728" />
+  <project name="nfcandroid_se_hidlimpl" path="nfcandroid_se_hidlimpl" remote="NXPNFCProject" revision="582d149bebb97e01ec071bbcfa9a05e356958f50" />
+  <project name="nfcandroid_secureelement" path="nfcandroid_secureelement" remote="NXPNFCProject" revision="adc2803d4a3c66e59656533a2001a78014532fdc" />
+  <project name="nfcandroid_weaver_hidlimpl" path="nfcandroid_weaver_hidlimpl" remote="NXPNFCProject" revision="d16ca163db23c291355a4c8a50a828bb256aaa9b" />
+</manifest>

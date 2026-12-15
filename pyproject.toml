@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nxpnfc"
+version = "2.0.0"
+requires-python = ">=3.9"
+
+[project.scripts]
+nxpnfc = "nxpnfc.__main__:main"
+
+[tool.setuptools]
+packages = ["nxpnfc"]
+
+[tool.setuptools.package-data]
+nxpnfc = ["catalog.json"]
