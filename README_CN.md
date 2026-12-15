@@ -9,6 +9,8 @@ repo sync -j4
 
 ## 图形界面快速开始
 
+![macOS 下载界面，已选中 Android 17 的 17.07.00 版本及全部 13 个仓库](docs/images/gui.png)
+
 运行 `python3 -m nxpnfc gui`。默认选择 Android 17、17.07.00 和全部 13 项。在 Browse 中选择独立目录，点 Download。再次下载会校验已有源码、跳过匹配项并补齐缺失项。部分失败可用 Retry Failed 重试仍勾选的失败项。
 
 - 默认使用所选版本的固定提交。14–16 仍为实验配置。勾选 Follow branches 后改为跟踪远端分支， 仅适用于 A17，包含动态固件 master，后续用 Advanced → Sync branches 快进，请另选目录。

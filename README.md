@@ -13,6 +13,8 @@ This community tool does not include AOSP, private components or customer hotfix
 
 ## Quick start
 
+![NXP NFC Middleware Downloader on macOS with all 13 Android 17 repositories selected for release 17.07.00](docs/images/gui.png)
+
 Run `python3 -m nxpnfc gui`, keep Android 17 selected and Follow branches unchecked,
 choose a separate folder and click Download. The GUI defaults to depth 1.
 Advanced offers ref overrides or branch sync, shallow cloning, verification, folder access, commit IDs and logs. Use the CLI for job counts, status, XML, locks and diff.

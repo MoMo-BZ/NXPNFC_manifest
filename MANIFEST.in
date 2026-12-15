@@ -1,3 +1,5 @@
 include README_CN.md CHANGELOG.md SECURITY.md CONTRIBUTING.md default.xml 12.0D.xml
 recursive-include manifests *.xml
 recursive-include docs *.md
+
+include docs/images/gui.png
